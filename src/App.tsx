@@ -12,6 +12,7 @@ interface Result {
 
 // API configuration
 const API_BASE_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
+const API_ENDPOINT = `${API_BASE_URL}/api/extract`;
 
 function App() {
   const [url, setUrl] = useState("");
@@ -60,7 +61,7 @@ function App() {
     setSuccess("");
 
     try {
-      const res = await axios.post(`${API_BASE_URL}/api/extract`, {
+      const res = await axios.post(API_ENDPOINT, {
         url: url.trim(),
       });
       

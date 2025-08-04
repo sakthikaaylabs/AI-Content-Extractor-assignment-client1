@@ -21,4 +21,4 @@ VITE_API_URL=http://localhost:5000
 3. **Deploy**: Push to your deployment platform
 
 ## Railway API URL
-Your API is deployed at: `https://ai-content-extractor-assignment-server-production.up.railway.app` 
+Your API is deployed at: `https://ai-content-extractor-assignment-server-production.up.railway.app/api/extract` 
