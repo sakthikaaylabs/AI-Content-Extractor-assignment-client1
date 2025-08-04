@@ -6,7 +6,7 @@ To deploy this app, you need to set the following environment variable:
 
 ### For Railway Deployment:
 ```
-VITE_API_URL=https://your-railway-app-url.railway.app
+VITE_API_URL=https://ai-content-extractor-assignment-server-production.up.railway.app
 ```
 
 ### For Local Development:
@@ -21,4 +21,4 @@ VITE_API_URL=http://localhost:5000
 3. **Deploy**: Push to your deployment platform
 
 ## Railway API URL
-Replace `your-railway-app-url` with your actual Railway app URL from your Railway dashboard. 
+Your API is deployed at: `https://ai-content-extractor-assignment-server-production.up.railway.app` 
